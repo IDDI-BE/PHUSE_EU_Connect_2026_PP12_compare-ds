@@ -11,6 +11,8 @@ Please refer to the `LICENSE` file for the full license text.
 The code contained in this repository was developed as part of the work presented at **PHUSE EU Connect 2026**.
 
 **Paper Number:** PP12
+Poster link: https://phuse.s3.eu-central-1.amazonaws.com/Archive/2026/Connect/EU/Glasgow/POS_PP12.pdf
+Paper link: https://phuse.s3.eu-central-1.amazonaws.com/Archive/2026/Connect/EU/Glasgow/PAP_PP12.pdf
 
 This repository accompanies the conference paper and poster and provides the corresponding code examples, utilities, and supporting materials discussed in the presentation.
 
